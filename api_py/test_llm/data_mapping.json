@@ -1,0 +1,10 @@
+{
+    "suv": ["suv", "tiguan", "4wd", "outdoor", "4motion", "q4"],
+    "stationcar": ["estate", "stationcar", "stationwagon"],
+    "black": ["black", "dark"],
+    "sedan": ["sedan", "saloon"],
+    "hatchback": ["hatchback", "liftback"],
+    "coupe": ["coupe", "convertible"],
+    "mpv": ["mpv", "muv", "minivan"]
+  }
+  
